@@ -1,0 +1,85 @@
+modelo,categoria,preguntas_totales,preguntas_evaluadas,accuracy
+Word2Vec,capital-common-countries,506,210,0.7095238095238096
+Word2Vec,capital-world,4524,200,0.71
+Word2Vec,currency,866,28,0.10714285714285714
+Word2Vec,city-in-state,2467,420,0.26904761904761904
+Word2Vec,family,506,156,0.7564102564102564
+Word2Vec,gram1-adjective-to-adverb,992,342,0.2631578947368421
+Word2Vec,gram2-opposite,812,42,0.42857142857142855
+Word2Vec,gram3-comparative,1332,552,0.6684782608695652
+Word2Vec,gram4-superlative,1122,240,0.5875
+Word2Vec,gram5-present-participle,1056,552,0.4384057971014493
+Word2Vec,gram6-nationality-adjective,1599,1161,0.7553832902670112
+Word2Vec,gram7-past-tense,1560,756,0.3888888888888889
+Word2Vec,gram8-plural,1332,552,0.6322463768115942
+Word2Vec,gram9-plural-verbs,870,240,0.4875
+GloVe,capital-common-countries,506,210,0.29523809523809524
+GloVe,capital-world,4524,200,0.295
+GloVe,currency,866,28,0.0
+GloVe,city-in-state,2467,420,0.21428571428571427
+GloVe,family,506,156,0.6538461538461539
+GloVe,gram1-adjective-to-adverb,992,342,0.049707602339181284
+GloVe,gram2-opposite,812,42,0.21428571428571427
+GloVe,gram3-comparative,1332,552,0.2463768115942029
+GloVe,gram4-superlative,1122,240,0.10416666666666667
+GloVe,gram5-present-participle,1056,552,0.10326086956521739
+GloVe,gram6-nationality-adjective,1599,1161,0.3169681309216193
+GloVe,gram7-past-tense,1560,756,0.11375661375661375
+GloVe,gram8-plural,1332,552,0.3278985507246377
+GloVe,gram9-plural-verbs,870,240,0.13333333333333333
+DeepWalk,capital-common-countries,506,210,0.004761904761904762
+DeepWalk,capital-world,4524,200,0.01
+DeepWalk,currency,866,28,0.0
+DeepWalk,city-in-state,2467,420,0.004761904761904762
+DeepWalk,family,506,156,0.0
+DeepWalk,gram1-adjective-to-adverb,992,342,0.0
+DeepWalk,gram2-opposite,812,42,0.0
+DeepWalk,gram3-comparative,1332,552,0.0
+DeepWalk,gram4-superlative,1122,240,0.008333333333333333
+DeepWalk,gram5-present-participle,1056,552,0.0
+DeepWalk,gram6-nationality-adjective,1599,1161,0.0
+DeepWalk,gram7-past-tense,1560,756,0.0
+DeepWalk,gram8-plural,1332,552,0.0036231884057971015
+DeepWalk,gram9-plural-verbs,870,240,0.0
+Hibrido concatenacion,capital-common-countries,506,210,0.6
+Hibrido concatenacion,capital-world,4524,200,0.6
+Hibrido concatenacion,currency,866,28,0.07142857142857142
+Hibrido concatenacion,city-in-state,2467,420,0.24285714285714285
+Hibrido concatenacion,family,506,156,0.717948717948718
+Hibrido concatenacion,gram1-adjective-to-adverb,992,342,0.19005847953216373
+Hibrido concatenacion,gram2-opposite,812,42,0.47619047619047616
+Hibrido concatenacion,gram3-comparative,1332,552,0.625
+Hibrido concatenacion,gram4-superlative,1122,240,0.6083333333333333
+Hibrido concatenacion,gram5-present-participle,1056,552,0.4257246376811594
+Hibrido concatenacion,gram6-nationality-adjective,1599,1161,0.7329888027562446
+Hibrido concatenacion,gram7-past-tense,1560,756,0.3558201058201058
+Hibrido concatenacion,gram8-plural,1332,552,0.6068840579710145
+Hibrido concatenacion,gram9-plural-verbs,870,240,0.49166666666666664
+Hibrido suma ponderada,capital-common-countries,506,210,0.4666666666666667
+Hibrido suma ponderada,capital-world,4524,200,0.515
+Hibrido suma ponderada,currency,866,28,0.14285714285714285
+Hibrido suma ponderada,city-in-state,2467,420,0.23809523809523808
+Hibrido suma ponderada,family,506,156,0.5641025641025641
+Hibrido suma ponderada,gram1-adjective-to-adverb,992,342,0.15497076023391812
+Hibrido suma ponderada,gram2-opposite,812,42,0.2857142857142857
+Hibrido suma ponderada,gram3-comparative,1332,552,0.4692028985507246
+Hibrido suma ponderada,gram4-superlative,1122,240,0.475
+Hibrido suma ponderada,gram5-present-participle,1056,552,0.36594202898550726
+Hibrido suma ponderada,gram6-nationality-adjective,1599,1161,0.6640826873385013
+Hibrido suma ponderada,gram7-past-tense,1560,756,0.2777777777777778
+Hibrido suma ponderada,gram8-plural,1332,552,0.4329710144927536
+Hibrido suma ponderada,gram9-plural-verbs,870,240,0.4083333333333333
+Hibrido PCA,capital-common-countries,506,210,0.7285714285714285
+Hibrido PCA,capital-world,4524,200,0.725
+Hibrido PCA,currency,866,28,0.10714285714285714
+Hibrido PCA,city-in-state,2467,420,0.2761904761904762
+Hibrido PCA,family,506,156,0.7051282051282052
+Hibrido PCA,gram1-adjective-to-adverb,992,342,0.20760233918128654
+Hibrido PCA,gram2-opposite,812,42,0.4523809523809524
+Hibrido PCA,gram3-comparative,1332,552,0.644927536231884
+Hibrido PCA,gram4-superlative,1122,240,0.5875
+Hibrido PCA,gram5-present-participle,1056,552,0.4311594202898551
+Hibrido PCA,gram6-nationality-adjective,1599,1161,0.7536606373815676
+Hibrido PCA,gram7-past-tense,1560,756,0.3862433862433862
+Hibrido PCA,gram8-plural,1332,552,0.6304347826086957
+Hibrido PCA,gram9-plural-verbs,870,240,0.4791666666666667

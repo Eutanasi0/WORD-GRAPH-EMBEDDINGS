@@ -1,0 +1,1933 @@
+modelo,palabra,categoria_real,categoria_predicha,correcto
+Word2Vec,diamond,1,5,0
+Word2Vec,ruby,1,45,0
+Word2Vec,pearl,1,28,0
+Word2Vec,hour,2,2,1
+Word2Vec,minute,2,2,1
+Word2Vec,second,2,2,1
+Word2Vec,year,2,2,1
+Word2Vec,day,2,2,1
+Word2Vec,century,2,23,0
+Word2Vec,month,2,2,1
+Word2Vec,decade,2,2,1
+Word2Vec,week,2,2,1
+Word2Vec,uncle,3,3,1
+Word2Vec,father,3,3,1
+Word2Vec,mother,3,3,1
+Word2Vec,brother,3,3,1
+Word2Vec,sister,3,3,1
+Word2Vec,cousin,3,3,1
+Word2Vec,grandfather,3,3,1
+Word2Vec,grandmother,3,3,1
+Word2Vec,nephew,3,3,1
+Word2Vec,mile,4,4,1
+Word2Vec,foot,4,4,1
+Word2Vec,inch,4,4,1
+Word2Vec,yard,4,4,1
+Word2Vec,metre,4,4,1
+Word2Vec,acre,4,4,1
+Word2Vec,iron,5,5,1
+Word2Vec,copper,5,5,1
+Word2Vec,steel,5,5,1
+Word2Vec,gold,5,5,1
+Word2Vec,aluminium,5,33,0
+Word2Vec,silver,5,5,1
+Word2Vec,tin,5,5,1
+Word2Vec,zinc,5,5,1
+Word2Vec,brass,5,34,0
+Word2Vec,lead,5,5,1
+Word2Vec,magazine,6,6,1
+Word2Vec,book,6,6,1
+Word2Vec,newspaper,6,6,1
+Word2Vec,novel,6,44,0
+Word2Vec,textbook,6,40,0
+Word2Vec,paper,6,6,1
+Word2Vec,article,6,6,1
+Word2Vec,letter,6,13,0
+Word2Vec,journal,6,6,1
+Word2Vec,lieutenant,7,7,1
+Word2Vec,general,7,7,1
+Word2Vec,private,7,50,0
+Word2Vec,captain,7,37,0
+Word2Vec,colonel,7,7,1
+Word2Vec,major,7,50,0
+Word2Vec,admiral,7,7,1
+Word2Vec,commander,7,7,1
+Word2Vec,dog,8,8,1
+Word2Vec,cat,8,8,1
+Word2Vec,horse,8,8,1
+Word2Vec,cow,8,8,1
+Word2Vec,lion,8,8,1
+Word2Vec,tiger,8,8,1
+Word2Vec,elephant,8,8,1
+Word2Vec,pig,8,8,1
+Word2Vec,bear,8,8,1
+Word2Vec,mouse,8,15,0
+Word2Vec,cotton,9,9,1
+Word2Vec,wool,9,9,1
+Word2Vec,silk,9,9,1
+Word2Vec,blue,10,10,1
+Word2Vec,red,10,10,1
+Word2Vec,green,10,10,1
+Word2Vec,yellow,10,10,1
+Word2Vec,orange,10,16,0
+Word2Vec,black,10,10,1
+Word2Vec,purple,10,10,1
+Word2Vec,white,10,10,1
+Word2Vec,pink,10,10,1
+Word2Vec,brown,10,10,1
+Word2Vec,knife,11,17,0
+Word2Vec,pan,11,10,0
+Word2Vec,pot,11,38,0
+Word2Vec,cup,11,29,0
+Word2Vec,bowl,11,11,1
+Word2Vec,church,12,24,0
+Word2Vec,synagogue,12,12,1
+Word2Vec,temple,12,12,1
+Word2Vec,chapel,12,12,1
+Word2Vec,cathedral,12,12,1
+Word2Vec,mosque,12,12,1
+Word2Vec,shrine,12,12,1
+Word2Vec,monastery,12,12,1
+Word2Vec,noun,13,13,1
+Word2Vec,adjective,13,13,1
+Word2Vec,verb,13,13,1
+Word2Vec,conjunction,13,13,1
+Word2Vec,proposition,13,13,1
+Word2Vec,word,13,13,1
+Word2Vec,sentence,13,13,1
+Word2Vec,infinitive,13,13,1
+Word2Vec,chair,14,18,0
+Word2Vec,table,14,41,0
+Word2Vec,bed,14,32,0
+Word2Vec,desk,14,32,0
+Word2Vec,lamp,14,32,0
+Word2Vec,television,14,45,0
+Word2Vec,legs,15,15,1
+Word2Vec,arms,15,17,0
+Word2Vec,head,15,18,0
+Word2Vec,eye,15,15,1
+Word2Vec,mouth,15,15,1
+Word2Vec,nose,15,15,1
+Word2Vec,finger,15,15,1
+Word2Vec,ear,15,15,1
+Word2Vec,hand,15,15,1
+Word2Vec,apple,16,8,0
+Word2Vec,orange,16,10,0
+Word2Vec,gun,17,17,1
+Word2Vec,rifle,17,17,1
+Word2Vec,bomb,17,48,0
+Word2Vec,club,17,29,0
+Word2Vec,sword,17,17,1
+Word2Vec,bow,17,15,0
+Word2Vec,pistol,17,17,1
+Word2Vec,rope,17,15,0
+Word2Vec,cannon,17,17,1
+Word2Vec,president,18,18,1
+Word2Vec,senator,18,18,1
+Word2Vec,mayor,18,18,1
+Word2Vec,secretary,18,18,1
+Word2Vec,governor,18,18,1
+Word2Vec,representative,18,18,1
+Word2Vec,chairman,18,18,1
+Word2Vec,house,19,32,0
+Word2Vec,flat,19,34,0
+Word2Vec,cave,19,28,0
+Word2Vec,hotel,19,32,0
+Word2Vec,home,19,50,0
+Word2Vec,beer,20,38,0
+Word2Vec,gin,20,38,0
+Word2Vec,wine,20,38,0
+Word2Vec,france,21,21,1
+Word2Vec,america,21,21,1
+Word2Vec,russia,21,21,1
+Word2Vec,england,21,21,1
+Word2Vec,germany,21,21,1
+Word2Vec,canada,21,21,1
+Word2Vec,italy,21,21,1
+Word2Vec,spain,21,21,1
+Word2Vec,mexico,21,21,1
+Word2Vec,china,21,21,1
+Word2Vec,murder,22,22,1
+Word2Vec,rape,22,22,1
+Word2Vec,theft,22,22,1
+Word2Vec,assault,22,48,0
+Word2Vec,killing,22,22,1
+Word2Vec,hammer,23,41,0
+Word2Vec,saw,23,2,0
+Word2Vec,level,23,41,0
+Word2Vec,ruler,23,24,0
+Word2Vec,priest,24,24,1
+Word2Vec,minister,24,18,0
+Word2Vec,rabbi,24,27,0
+Word2Vec,pope,24,24,1
+Word2Vec,bishop,24,24,1
+Word2Vec,cardinal,24,24,1
+Word2Vec,salt,25,38,0
+Word2Vec,pepper,25,42,0
+Word2Vec,sugar,25,38,0
+Word2Vec,oil,26,26,1
+Word2Vec,gas,26,26,1
+Word2Vec,coal,26,26,1
+Word2Vec,wood,26,9,0
+Word2Vec,diesel,26,39,0
+Word2Vec,methane,26,33,0
+Word2Vec,electricity,26,26,1
+Word2Vec,doctor,27,27,1
+Word2Vec,lawyer,27,27,1
+Word2Vec,teacher,27,27,1
+Word2Vec,engineer,27,27,1
+Word2Vec,professor,27,27,1
+Word2Vec,psychologist,27,27,1
+Word2Vec,mountain,28,28,1
+Word2Vec,hill,28,19,0
+Word2Vec,valley,28,28,1
+Word2Vec,river,28,28,1
+Word2Vec,plateau,28,28,1
+Word2Vec,lake,28,28,1
+Word2Vec,cliff,28,28,1
+Word2Vec,ocean,28,28,1
+Word2Vec,volcano,28,28,1
+Word2Vec,football,29,29,1
+Word2Vec,baseball,29,29,1
+Word2Vec,basketball,29,29,1
+Word2Vec,tennis,29,29,1
+Word2Vec,swimming,29,29,1
+Word2Vec,soccer,29,29,1
+Word2Vec,golf,29,29,1
+Word2Vec,hockey,29,29,1
+Word2Vec,bowling,29,29,1
+Word2Vec,hurricane,30,30,1
+Word2Vec,rain,30,30,1
+Word2Vec,snow,30,30,1
+Word2Vec,storm,30,30,1
+Word2Vec,wind,30,30,1
+Word2Vec,clouds,30,33,0
+Word2Vec,shirt,31,31,1
+Word2Vec,shoes,31,31,1
+Word2Vec,coat,31,8,0
+Word2Vec,dress,31,31,1
+Word2Vec,hat,31,31,1
+Word2Vec,window,32,32,1
+Word2Vec,door,32,32,1
+Word2Vec,roof,32,32,1
+Word2Vec,wall,32,32,1
+Word2Vec,floor,32,32,1
+Word2Vec,room,32,14,0
+Word2Vec,brick,32,32,1
+Word2Vec,hall,32,50,0
+Word2Vec,oxygen,33,33,1
+Word2Vec,hydrogen,33,33,1
+Word2Vec,nitrogen,33,33,1
+Word2Vec,sodium,33,33,1
+Word2Vec,helium,33,33,1
+Word2Vec,chlorine,33,33,1
+Word2Vec,potassium,33,33,1
+Word2Vec,carbon,33,33,1
+Word2Vec,piano,34,34,1
+Word2Vec,drum,34,34,1
+Word2Vec,trumpet,34,34,1
+Word2Vec,violin,34,34,1
+Word2Vec,clarinet,34,34,1
+Word2Vec,flute,34,34,1
+Word2Vec,guitar,34,34,1
+Word2Vec,dollar,35,35,1
+Word2Vec,franc,35,35,1
+Word2Vec,pound,35,35,1
+Word2Vec,cent,35,35,1
+Word2Vec,coin,35,35,1
+Word2Vec,jazz,36,36,1
+Word2Vec,classical,36,40,0
+Word2Vec,rock,36,36,1
+Word2Vec,pop,36,36,1
+Word2Vec,folk,36,36,1
+Word2Vec,symphony,36,36,1
+Word2Vec,opera,36,36,1
+Word2Vec,blues,36,36,1
+Word2Vec,concerto,36,34,0
+Word2Vec,concert,36,36,1
+Word2Vec,robin,37,45,0
+Word2Vec,eagle,37,8,0
+Word2Vec,canary,37,28,0
+Word2Vec,milk,38,38,1
+Word2Vec,coke,38,38,1
+Word2Vec,water,38,26,0
+Word2Vec,coffee,38,20,0
+Word2Vec,tea,38,38,1
+Word2Vec,juice,38,38,1
+Word2Vec,car,39,39,1
+Word2Vec,bus,39,39,1
+Word2Vec,plane,39,39,1
+Word2Vec,train,39,39,1
+Word2Vec,truck,39,39,1
+Word2Vec,bicycle,39,39,1
+Word2Vec,motorcycle,39,39,1
+Word2Vec,boat,39,39,1
+Word2Vec,chemistry,40,40,1
+Word2Vec,physics,40,40,1
+Word2Vec,psychology,40,40,1
+Word2Vec,biology,40,40,1
+Word2Vec,astronomy,40,40,1
+Word2Vec,mathematics,40,40,1
+Word2Vec,geology,40,40,1
+Word2Vec,ball,41,29,0
+Word2Vec,game,41,29,0
+Word2Vec,block,41,32,0
+Word2Vec,top,41,14,0
+Word2Vec,bicycle,41,39,0
+Word2Vec,balloon,41,17,0
+Word2Vec,corn,42,25,0
+Word2Vec,bean,42,8,0
+Word2Vec,potato,42,38,0
+Word2Vec,fly,43,41,0
+Word2Vec,ant,43,43,1
+Word2Vec,bee,43,8,0
+Word2Vec,spider,43,8,0
+Word2Vec,mary,44,44,1
+Word2Vec,sue,44,44,1
+Word2Vec,anne,44,44,1
+Word2Vec,jane,44,44,1
+Word2Vec,carol,44,44,1
+Word2Vec,barbara,44,44,1
+Word2Vec,linda,44,44,1
+Word2Vec,joan,44,44,1
+Word2Vec,john,45,45,1
+Word2Vec,bob,45,45,1
+Word2Vec,bill,45,45,1
+Word2Vec,jim,45,45,1
+Word2Vec,tom,45,45,1
+Word2Vec,joe,45,45,1
+Word2Vec,dick,45,45,1
+Word2Vec,mike,45,45,1
+Word2Vec,george,45,45,1
+Word2Vec,jack,45,45,1
+Word2Vec,cancer,46,46,1
+Word2Vec,tuberculosis,46,46,1
+Word2Vec,malaria,46,46,1
+Word2Vec,cold,46,30,0
+Word2Vec,oak,47,47,1
+Word2Vec,pine,47,47,1
+Word2Vec,cruiser,48,48,1
+Word2Vec,submarine,48,48,1
+Word2Vec,bass,49,34,0
+Word2Vec,salmon,49,25,0
+Word2Vec,philadelphia,50,50,1
+Word2Vec,chicago,50,50,1
+Word2Vec,detroit,50,50,1
+Word2Vec,washington,50,50,1
+Word2Vec,dallas,50,50,1
+Word2Vec,baltimore,50,50,1
+Word2Vec,london,50,50,1
+Word2Vec,paris,50,21,0
+Word2Vec,miami,50,50,1
+Word2Vec,boston,50,50,1
+GloVe,diamond,1,25,0
+GloVe,ruby,1,44,0
+GloVe,pearl,1,47,0
+GloVe,hour,2,2,1
+GloVe,minute,2,2,1
+GloVe,second,2,2,1
+GloVe,year,2,2,1
+GloVe,day,2,2,1
+GloVe,century,2,2,1
+GloVe,month,2,2,1
+GloVe,decade,2,2,1
+GloVe,week,2,2,1
+GloVe,uncle,3,3,1
+GloVe,father,3,3,1
+GloVe,mother,3,3,1
+GloVe,brother,3,3,1
+GloVe,sister,3,3,1
+GloVe,cousin,3,3,1
+GloVe,grandfather,3,3,1
+GloVe,grandmother,3,3,1
+GloVe,nephew,3,3,1
+GloVe,mile,4,4,1
+GloVe,foot,4,4,1
+GloVe,inch,4,4,1
+GloVe,yard,4,4,1
+GloVe,metre,4,4,1
+GloVe,acre,4,35,0
+GloVe,iron,5,5,1
+GloVe,copper,5,5,1
+GloVe,steel,5,5,1
+GloVe,gold,5,5,1
+GloVe,aluminium,5,33,0
+GloVe,silver,5,5,1
+GloVe,tin,5,9,0
+GloVe,zinc,5,5,1
+GloVe,brass,5,34,0
+GloVe,lead,5,5,1
+GloVe,magazine,6,6,1
+GloVe,book,6,6,1
+GloVe,newspaper,6,6,1
+GloVe,novel,6,6,1
+GloVe,textbook,6,34,0
+GloVe,paper,6,6,1
+GloVe,article,6,6,1
+GloVe,letter,6,13,0
+GloVe,journal,6,40,0
+GloVe,lieutenant,7,18,0
+GloVe,general,7,7,1
+GloVe,private,7,18,0
+GloVe,captain,7,45,0
+GloVe,colonel,7,7,1
+GloVe,major,7,21,0
+GloVe,admiral,7,24,0
+GloVe,commander,7,7,1
+GloVe,dog,8,8,1
+GloVe,cat,8,8,1
+GloVe,horse,8,10,0
+GloVe,cow,8,14,0
+GloVe,lion,8,37,0
+GloVe,tiger,8,1,0
+GloVe,elephant,8,37,0
+GloVe,pig,8,42,0
+GloVe,bear,8,10,0
+GloVe,mouse,8,34,0
+GloVe,cotton,9,38,0
+GloVe,wool,9,9,1
+GloVe,silk,9,47,0
+GloVe,blue,10,10,1
+GloVe,red,10,10,1
+GloVe,green,10,10,1
+GloVe,yellow,10,10,1
+GloVe,orange,10,10,1
+GloVe,black,10,10,1
+GloVe,purple,10,31,0
+GloVe,white,10,10,1
+GloVe,pink,10,8,0
+GloVe,brown,10,10,1
+GloVe,knife,11,17,0
+GloVe,pan,11,37,0
+GloVe,pot,11,43,0
+GloVe,cup,11,29,0
+GloVe,bowl,11,11,1
+GloVe,church,12,24,0
+GloVe,synagogue,12,12,1
+GloVe,temple,12,12,1
+GloVe,chapel,12,12,1
+GloVe,cathedral,12,12,1
+GloVe,mosque,12,47,0
+GloVe,shrine,12,12,1
+GloVe,monastery,12,12,1
+GloVe,noun,13,13,1
+GloVe,adjective,13,42,0
+GloVe,verb,13,13,1
+GloVe,conjunction,13,33,0
+GloVe,proposition,13,13,1
+GloVe,word,13,13,1
+GloVe,sentence,13,2,0
+GloVe,infinitive,13,47,0
+GloVe,chair,14,7,0
+GloVe,table,14,41,0
+GloVe,bed,14,15,0
+GloVe,desk,14,31,0
+GloVe,lamp,14,42,0
+GloVe,television,14,6,0
+GloVe,legs,15,15,1
+GloVe,arms,15,15,1
+GloVe,head,15,18,0
+GloVe,eye,15,15,1
+GloVe,mouth,15,15,1
+GloVe,nose,15,31,0
+GloVe,finger,15,32,0
+GloVe,ear,15,31,0
+GloVe,hand,15,15,1
+GloVe,apple,16,45,0
+GloVe,orange,16,10,0
+GloVe,gun,17,17,1
+GloVe,rifle,17,17,1
+GloVe,bomb,17,48,0
+GloVe,club,17,29,0
+GloVe,sword,17,15,0
+GloVe,bow,17,14,0
+GloVe,pistol,17,42,0
+GloVe,rope,17,14,0
+GloVe,cannon,17,48,0
+GloVe,president,18,18,1
+GloVe,senator,18,18,1
+GloVe,mayor,18,18,1
+GloVe,secretary,18,18,1
+GloVe,governor,18,18,1
+GloVe,representative,18,18,1
+GloVe,chairman,18,18,1
+GloVe,house,19,18,0
+GloVe,flat,19,32,0
+GloVe,cave,19,47,0
+GloVe,hotel,19,32,0
+GloVe,home,19,50,0
+GloVe,beer,20,20,1
+GloVe,gin,20,42,0
+GloVe,wine,20,38,0
+GloVe,france,21,21,1
+GloVe,america,21,21,1
+GloVe,russia,21,21,1
+GloVe,england,21,21,1
+GloVe,germany,21,21,1
+GloVe,canada,21,21,1
+GloVe,italy,21,21,1
+GloVe,spain,21,21,1
+GloVe,mexico,21,21,1
+GloVe,china,21,21,1
+GloVe,murder,22,22,1
+GloVe,rape,22,46,0
+GloVe,theft,22,42,0
+GloVe,assault,22,17,0
+GloVe,killing,22,50,0
+GloVe,hammer,23,37,0
+GloVe,saw,23,2,0
+GloVe,level,23,41,0
+GloVe,ruler,23,24,0
+GloVe,priest,24,24,1
+GloVe,minister,24,18,0
+GloVe,rabbi,24,24,1
+GloVe,pope,24,24,1
+GloVe,bishop,24,24,1
+GloVe,cardinal,24,24,1
+GloVe,salt,25,28,0
+GloVe,pepper,25,8,0
+GloVe,sugar,25,38,0
+GloVe,oil,26,26,1
+GloVe,gas,26,26,1
+GloVe,coal,26,5,0
+GloVe,wood,26,25,0
+GloVe,diesel,26,33,0
+GloVe,methane,26,33,0
+GloVe,electricity,26,26,1
+GloVe,doctor,27,27,1
+GloVe,lawyer,27,27,1
+GloVe,teacher,27,27,1
+GloVe,engineer,27,27,1
+GloVe,professor,27,27,1
+GloVe,psychologist,27,42,0
+GloVe,mountain,28,28,1
+GloVe,hill,28,50,0
+GloVe,valley,28,28,1
+GloVe,river,28,28,1
+GloVe,plateau,28,28,1
+GloVe,lake,28,28,1
+GloVe,cliff,28,1,0
+GloVe,ocean,28,28,1
+GloVe,volcano,28,47,0
+GloVe,football,29,29,1
+GloVe,baseball,29,29,1
+GloVe,basketball,29,29,1
+GloVe,tennis,29,29,1
+GloVe,swimming,29,9,0
+GloVe,soccer,29,29,1
+GloVe,golf,29,29,1
+GloVe,hockey,29,29,1
+GloVe,bowling,29,47,0
+GloVe,hurricane,30,35,0
+GloVe,rain,30,30,1
+GloVe,snow,30,10,0
+GloVe,storm,30,30,1
+GloVe,wind,30,30,1
+GloVe,clouds,30,42,0
+GloVe,shirt,31,43,0
+GloVe,shoes,31,31,1
+GloVe,coat,31,15,0
+GloVe,dress,31,31,1
+GloVe,hat,31,10,0
+GloVe,window,32,41,0
+GloVe,door,32,41,0
+GloVe,roof,32,14,0
+GloVe,wall,32,28,0
+GloVe,floor,32,28,0
+GloVe,room,32,19,0
+GloVe,brick,32,9,0
+GloVe,hall,32,19,0
+GloVe,oxygen,33,33,1
+GloVe,hydrogen,33,33,1
+GloVe,nitrogen,33,33,1
+GloVe,sodium,33,42,0
+GloVe,helium,33,33,1
+GloVe,chlorine,33,42,0
+GloVe,potassium,33,42,0
+GloVe,carbon,33,33,1
+GloVe,piano,34,34,1
+GloVe,drum,34,34,1
+GloVe,trumpet,34,34,1
+GloVe,violin,34,34,1
+GloVe,clarinet,34,42,0
+GloVe,flute,34,34,1
+GloVe,guitar,34,49,0
+GloVe,dollar,35,35,1
+GloVe,franc,35,35,1
+GloVe,pound,35,35,1
+GloVe,cent,35,4,0
+GloVe,coin,35,43,0
+GloVe,jazz,36,36,1
+GloVe,classical,36,40,0
+GloVe,rock,36,36,1
+GloVe,pop,36,36,1
+GloVe,folk,36,36,1
+GloVe,symphony,36,35,0
+GloVe,opera,36,36,1
+GloVe,blues,36,36,1
+GloVe,concerto,36,34,0
+GloVe,concert,36,36,1
+GloVe,robin,37,44,0
+GloVe,eagle,37,43,0
+GloVe,canary,37,47,0
+GloVe,milk,38,38,1
+GloVe,coke,38,42,0
+GloVe,water,38,26,0
+GloVe,coffee,38,25,0
+GloVe,tea,38,38,1
+GloVe,juice,38,42,0
+GloVe,car,39,39,1
+GloVe,bus,39,39,1
+GloVe,plane,39,32,0
+GloVe,train,39,39,1
+GloVe,truck,39,17,0
+GloVe,bicycle,39,34,0
+GloVe,motorcycle,39,34,0
+GloVe,boat,39,41,0
+GloVe,chemistry,40,40,1
+GloVe,physics,40,40,1
+GloVe,psychology,40,40,1
+GloVe,biology,40,40,1
+GloVe,astronomy,40,40,1
+GloVe,mathematics,40,40,1
+GloVe,geology,40,40,1
+GloVe,ball,41,32,0
+GloVe,game,41,29,0
+GloVe,block,41,13,0
+GloVe,top,41,19,0
+GloVe,bicycle,41,34,0
+GloVe,balloon,41,48,0
+GloVe,corn,42,9,0
+GloVe,bean,42,43,0
+GloVe,potato,42,42,1
+GloVe,fly,43,39,0
+GloVe,ant,43,42,0
+GloVe,bee,43,42,0
+GloVe,spider,43,44,0
+GloVe,mary,44,3,0
+GloVe,sue,44,44,1
+GloVe,anne,44,44,1
+GloVe,jane,44,44,1
+GloVe,carol,44,44,1
+GloVe,barbara,44,44,1
+GloVe,linda,44,44,1
+GloVe,joan,44,44,1
+GloVe,john,45,45,1
+GloVe,bob,45,45,1
+GloVe,bill,45,45,1
+GloVe,jim,45,45,1
+GloVe,tom,45,45,1
+GloVe,joe,45,45,1
+GloVe,dick,45,45,1
+GloVe,mike,45,45,1
+GloVe,george,45,45,1
+GloVe,jack,45,45,1
+GloVe,cancer,46,22,0
+GloVe,tuberculosis,46,22,0
+GloVe,malaria,46,9,0
+GloVe,cold,46,30,0
+GloVe,oak,47,47,1
+GloVe,pine,47,42,0
+GloVe,cruiser,48,17,0
+GloVe,submarine,48,39,0
+GloVe,bass,49,34,0
+GloVe,salmon,49,42,0
+GloVe,philadelphia,50,50,1
+GloVe,chicago,50,50,1
+GloVe,detroit,50,28,0
+GloVe,washington,50,50,1
+GloVe,dallas,50,50,1
+GloVe,baltimore,50,50,1
+GloVe,london,50,50,1
+GloVe,paris,50,21,0
+GloVe,miami,50,50,1
+GloVe,boston,50,50,1
+DeepWalk,diamond,1,38,0
+DeepWalk,ruby,1,34,0
+DeepWalk,pearl,1,37,0
+DeepWalk,hour,2,8,0
+DeepWalk,minute,2,38,0
+DeepWalk,second,2,2,1
+DeepWalk,year,2,7,0
+DeepWalk,day,2,7,0
+DeepWalk,century,2,21,0
+DeepWalk,month,2,2,1
+DeepWalk,decade,2,46,0
+DeepWalk,week,2,36,0
+DeepWalk,uncle,3,44,0
+DeepWalk,father,3,45,0
+DeepWalk,mother,3,45,0
+DeepWalk,brother,3,18,0
+DeepWalk,sister,3,3,1
+DeepWalk,cousin,3,44,0
+DeepWalk,grandfather,3,12,0
+DeepWalk,grandmother,3,35,0
+DeepWalk,nephew,3,44,0
+DeepWalk,mile,4,29,0
+DeepWalk,foot,4,32,0
+DeepWalk,inch,4,42,0
+DeepWalk,yard,4,47,0
+DeepWalk,metre,4,38,0
+DeepWalk,acre,4,9,0
+DeepWalk,iron,5,26,0
+DeepWalk,copper,5,26,0
+DeepWalk,steel,5,26,0
+DeepWalk,gold,5,10,0
+DeepWalk,aluminium,5,33,0
+DeepWalk,silver,5,28,0
+DeepWalk,tin,5,34,0
+DeepWalk,zinc,5,38,0
+DeepWalk,brass,5,17,0
+DeepWalk,lead,5,41,0
+DeepWalk,magazine,6,36,0
+DeepWalk,book,6,6,1
+DeepWalk,newspaper,6,29,0
+DeepWalk,novel,6,45,0
+DeepWalk,textbook,6,42,0
+DeepWalk,paper,6,41,0
+DeepWalk,article,6,2,0
+DeepWalk,letter,6,2,0
+DeepWalk,journal,6,14,0
+DeepWalk,lieutenant,7,18,0
+DeepWalk,general,7,2,0
+DeepWalk,private,7,23,0
+DeepWalk,captain,7,18,0
+DeepWalk,colonel,7,44,0
+DeepWalk,major,7,2,0
+DeepWalk,admiral,7,18,0
+DeepWalk,commander,7,18,0
+DeepWalk,dog,8,36,0
+DeepWalk,cat,8,39,0
+DeepWalk,horse,8,28,0
+DeepWalk,cow,8,42,0
+DeepWalk,lion,8,27,0
+DeepWalk,tiger,8,9,0
+DeepWalk,elephant,8,28,0
+DeepWalk,pig,8,31,0
+DeepWalk,bear,8,10,0
+DeepWalk,mouse,8,40,0
+DeepWalk,cotton,9,11,0
+DeepWalk,wool,9,42,0
+DeepWalk,silk,9,42,0
+DeepWalk,blue,10,41,0
+DeepWalk,red,10,2,0
+DeepWalk,green,10,10,1
+DeepWalk,yellow,10,15,0
+DeepWalk,orange,10,29,0
+DeepWalk,black,10,2,0
+DeepWalk,purple,10,11,0
+DeepWalk,white,10,2,0
+DeepWalk,pink,10,34,0
+DeepWalk,brown,10,50,0
+DeepWalk,knife,11,9,0
+DeepWalk,pan,11,35,0
+DeepWalk,pot,11,42,0
+DeepWalk,cup,11,36,0
+DeepWalk,bowl,11,22,0
+DeepWalk,church,12,7,0
+DeepWalk,synagogue,12,47,0
+DeepWalk,temple,12,19,0
+DeepWalk,chapel,12,12,1
+DeepWalk,cathedral,12,44,0
+DeepWalk,mosque,12,46,0
+DeepWalk,shrine,12,47,0
+DeepWalk,monastery,12,9,0
+DeepWalk,noun,13,40,0
+DeepWalk,adjective,13,42,0
+DeepWalk,verb,13,40,0
+DeepWalk,conjunction,13,40,0
+DeepWalk,proposition,13,17,0
+DeepWalk,word,13,2,0
+DeepWalk,sentence,13,13,1
+DeepWalk,infinitive,13,42,0
+DeepWalk,chair,14,37,0
+DeepWalk,table,14,33,0
+DeepWalk,bed,14,4,0
+DeepWalk,desk,14,42,0
+DeepWalk,lamp,14,38,0
+DeepWalk,television,14,19,0
+DeepWalk,legs,15,17,0
+DeepWalk,arms,15,22,0
+DeepWalk,head,15,10,0
+DeepWalk,eye,15,30,0
+DeepWalk,mouth,15,30,0
+DeepWalk,nose,15,31,0
+DeepWalk,finger,15,31,0
+DeepWalk,ear,15,38,0
+DeepWalk,hand,15,2,0
+DeepWalk,apple,16,41,0
+DeepWalk,orange,16,29,0
+DeepWalk,gun,17,39,0
+DeepWalk,rifle,17,42,0
+DeepWalk,bomb,17,46,0
+DeepWalk,club,17,45,0
+DeepWalk,sword,17,8,0
+DeepWalk,bow,17,42,0
+DeepWalk,pistol,17,42,0
+DeepWalk,rope,17,42,0
+DeepWalk,cannon,17,42,0
+DeepWalk,president,18,7,0
+DeepWalk,senator,18,18,1
+DeepWalk,mayor,18,44,0
+DeepWalk,secretary,18,18,1
+DeepWalk,governor,18,18,1
+DeepWalk,representative,18,24,0
+DeepWalk,chairman,18,44,0
+DeepWalk,house,19,6,0
+DeepWalk,flat,19,33,0
+DeepWalk,cave,19,12,0
+DeepWalk,hotel,19,50,0
+DeepWalk,home,19,7,0
+DeepWalk,beer,20,38,0
+DeepWalk,gin,20,9,0
+DeepWalk,wine,20,14,0
+DeepWalk,france,21,21,1
+DeepWalk,america,21,21,1
+DeepWalk,russia,21,21,1
+DeepWalk,england,21,21,1
+DeepWalk,germany,21,21,1
+DeepWalk,canada,21,21,1
+DeepWalk,italy,21,21,1
+DeepWalk,spain,21,21,1
+DeepWalk,mexico,21,21,1
+DeepWalk,china,21,21,1
+DeepWalk,murder,22,19,0
+DeepWalk,rape,22,43,0
+DeepWalk,theft,22,42,0
+DeepWalk,assault,22,37,0
+DeepWalk,killing,22,19,0
+DeepWalk,hammer,23,31,0
+DeepWalk,saw,23,7,0
+DeepWalk,level,23,41,0
+DeepWalk,ruler,23,24,0
+DeepWalk,priest,24,27,0
+DeepWalk,minister,24,18,0
+DeepWalk,rabbi,24,35,0
+DeepWalk,pope,24,24,1
+DeepWalk,bishop,24,18,0
+DeepWalk,cardinal,24,37,0
+DeepWalk,salt,25,5,0
+DeepWalk,pepper,25,9,0
+DeepWalk,sugar,25,5,0
+DeepWalk,oil,26,5,0
+DeepWalk,gas,26,33,0
+DeepWalk,coal,26,5,0
+DeepWalk,wood,26,8,0
+DeepWalk,diesel,26,42,0
+DeepWalk,methane,26,13,0
+DeepWalk,electricity,26,33,0
+DeepWalk,doctor,27,27,1
+DeepWalk,lawyer,27,44,0
+DeepWalk,teacher,27,24,0
+DeepWalk,engineer,27,29,0
+DeepWalk,professor,27,45,0
+DeepWalk,psychologist,27,35,0
+DeepWalk,mountain,28,28,1
+DeepWalk,hill,28,50,0
+DeepWalk,valley,28,50,0
+DeepWalk,river,28,2,0
+DeepWalk,plateau,28,9,0
+DeepWalk,lake,28,28,1
+DeepWalk,cliff,28,8,0
+DeepWalk,ocean,28,39,0
+DeepWalk,volcano,28,42,0
+DeepWalk,football,29,45,0
+DeepWalk,baseball,29,45,0
+DeepWalk,basketball,29,44,0
+DeepWalk,tennis,29,11,0
+DeepWalk,swimming,29,38,0
+DeepWalk,soccer,29,37,0
+DeepWalk,golf,29,4,0
+DeepWalk,hockey,29,29,1
+DeepWalk,bowling,29,42,0
+DeepWalk,hurricane,30,22,0
+DeepWalk,rain,30,5,0
+DeepWalk,snow,30,15,0
+DeepWalk,storm,30,31,0
+DeepWalk,wind,30,5,0
+DeepWalk,clouds,30,38,0
+DeepWalk,shirt,31,43,0
+DeepWalk,shoes,31,8,0
+DeepWalk,coat,31,8,0
+DeepWalk,dress,31,15,0
+DeepWalk,hat,31,34,0
+DeepWalk,window,32,38,0
+DeepWalk,door,32,17,0
+DeepWalk,roof,32,30,0
+DeepWalk,wall,32,10,0
+DeepWalk,floor,32,5,0
+DeepWalk,room,32,10,0
+DeepWalk,brick,32,17,0
+DeepWalk,hall,32,45,0
+DeepWalk,oxygen,33,33,1
+DeepWalk,hydrogen,33,33,1
+DeepWalk,nitrogen,33,33,1
+DeepWalk,sodium,33,33,1
+DeepWalk,helium,33,33,1
+DeepWalk,chlorine,33,40,0
+DeepWalk,potassium,33,42,0
+DeepWalk,carbon,33,33,1
+DeepWalk,piano,34,34,1
+DeepWalk,drum,34,15,0
+DeepWalk,trumpet,34,9,0
+DeepWalk,violin,34,47,0
+DeepWalk,clarinet,34,42,0
+DeepWalk,flute,34,34,1
+DeepWalk,guitar,34,6,0
+DeepWalk,dollar,35,29,0
+DeepWalk,franc,35,35,1
+DeepWalk,pound,35,9,0
+DeepWalk,cent,35,9,0
+DeepWalk,coin,35,4,0
+DeepWalk,jazz,36,36,1
+DeepWalk,classical,36,6,0
+DeepWalk,rock,36,19,0
+DeepWalk,pop,36,50,0
+DeepWalk,folk,36,8,0
+DeepWalk,symphony,36,11,0
+DeepWalk,opera,36,44,0
+DeepWalk,blues,36,36,1
+DeepWalk,concerto,36,9,0
+DeepWalk,concert,36,36,1
+DeepWalk,robin,37,44,0
+DeepWalk,eagle,37,29,0
+DeepWalk,canary,37,35,0
+DeepWalk,milk,38,38,1
+DeepWalk,coke,38,4,0
+DeepWalk,water,38,26,0
+DeepWalk,coffee,38,20,0
+DeepWalk,tea,38,38,1
+DeepWalk,juice,38,42,0
+DeepWalk,car,39,41,0
+DeepWalk,bus,39,40,0
+DeepWalk,plane,39,5,0
+DeepWalk,train,39,28,0
+DeepWalk,truck,39,48,0
+DeepWalk,bicycle,39,39,1
+DeepWalk,motorcycle,39,14,0
+DeepWalk,boat,39,10,0
+DeepWalk,chemistry,40,13,0
+DeepWalk,physics,40,40,1
+DeepWalk,psychology,40,40,1
+DeepWalk,biology,40,40,1
+DeepWalk,astronomy,40,13,0
+DeepWalk,mathematics,40,40,1
+DeepWalk,geology,40,4,0
+DeepWalk,ball,41,32,0
+DeepWalk,game,41,2,0
+DeepWalk,block,41,26,0
+DeepWalk,top,41,41,1
+DeepWalk,bicycle,41,39,0
+DeepWalk,balloon,41,17,0
+DeepWalk,corn,42,38,0
+DeepWalk,bean,42,9,0
+DeepWalk,potato,42,9,0
+DeepWalk,fly,43,38,0
+DeepWalk,ant,43,11,0
+DeepWalk,bee,43,31,0
+DeepWalk,spider,43,34,0
+DeepWalk,mary,44,45,0
+DeepWalk,sue,44,9,0
+DeepWalk,anne,44,3,0
+DeepWalk,jane,44,44,1
+DeepWalk,carol,44,47,0
+DeepWalk,barbara,44,44,1
+DeepWalk,linda,44,37,0
+DeepWalk,joan,44,45,0
+DeepWalk,john,45,7,0
+DeepWalk,bob,45,45,1
+DeepWalk,bill,45,45,1
+DeepWalk,jim,45,45,1
+DeepWalk,tom,45,44,0
+DeepWalk,joe,45,45,1
+DeepWalk,dick,45,44,0
+DeepWalk,mike,45,45,1
+DeepWalk,george,45,45,1
+DeepWalk,jack,45,45,1
+DeepWalk,cancer,46,40,0
+DeepWalk,tuberculosis,46,9,0
+DeepWalk,malaria,46,9,0
+DeepWalk,cold,46,5,0
+DeepWalk,oak,47,29,0
+DeepWalk,pine,47,34,0
+DeepWalk,cruiser,48,9,0
+DeepWalk,submarine,48,32,0
+DeepWalk,bass,49,36,0
+DeepWalk,salmon,49,42,0
+DeepWalk,philadelphia,50,37,0
+DeepWalk,chicago,50,44,0
+DeepWalk,detroit,50,50,1
+DeepWalk,washington,50,18,0
+DeepWalk,dallas,50,37,0
+DeepWalk,baltimore,50,44,0
+DeepWalk,london,50,21,0
+DeepWalk,paris,50,45,0
+DeepWalk,miami,50,37,0
+DeepWalk,boston,50,50,1
+Hibrido concatenacion,diamond,1,5,0
+Hibrido concatenacion,ruby,1,14,0
+Hibrido concatenacion,pearl,1,28,0
+Hibrido concatenacion,hour,2,2,1
+Hibrido concatenacion,minute,2,4,0
+Hibrido concatenacion,second,2,2,1
+Hibrido concatenacion,year,2,2,1
+Hibrido concatenacion,day,2,2,1
+Hibrido concatenacion,century,2,23,0
+Hibrido concatenacion,month,2,2,1
+Hibrido concatenacion,decade,2,2,1
+Hibrido concatenacion,week,2,2,1
+Hibrido concatenacion,uncle,3,3,1
+Hibrido concatenacion,father,3,3,1
+Hibrido concatenacion,mother,3,3,1
+Hibrido concatenacion,brother,3,3,1
+Hibrido concatenacion,sister,3,3,1
+Hibrido concatenacion,cousin,3,3,1
+Hibrido concatenacion,grandfather,3,3,1
+Hibrido concatenacion,grandmother,3,3,1
+Hibrido concatenacion,nephew,3,3,1
+Hibrido concatenacion,mile,4,4,1
+Hibrido concatenacion,foot,4,4,1
+Hibrido concatenacion,inch,4,4,1
+Hibrido concatenacion,yard,4,4,1
+Hibrido concatenacion,metre,4,4,1
+Hibrido concatenacion,acre,4,4,1
+Hibrido concatenacion,iron,5,5,1
+Hibrido concatenacion,copper,5,5,1
+Hibrido concatenacion,steel,5,5,1
+Hibrido concatenacion,gold,5,5,1
+Hibrido concatenacion,aluminium,5,33,0
+Hibrido concatenacion,silver,5,5,1
+Hibrido concatenacion,tin,5,5,1
+Hibrido concatenacion,zinc,5,5,1
+Hibrido concatenacion,brass,5,34,0
+Hibrido concatenacion,lead,5,5,1
+Hibrido concatenacion,magazine,6,6,1
+Hibrido concatenacion,book,6,6,1
+Hibrido concatenacion,newspaper,6,6,1
+Hibrido concatenacion,novel,6,6,1
+Hibrido concatenacion,textbook,6,40,0
+Hibrido concatenacion,paper,6,6,1
+Hibrido concatenacion,article,6,6,1
+Hibrido concatenacion,letter,6,6,1
+Hibrido concatenacion,journal,6,6,1
+Hibrido concatenacion,lieutenant,7,7,1
+Hibrido concatenacion,general,7,7,1
+Hibrido concatenacion,private,7,50,0
+Hibrido concatenacion,captain,7,37,0
+Hibrido concatenacion,colonel,7,7,1
+Hibrido concatenacion,major,7,2,0
+Hibrido concatenacion,admiral,7,7,1
+Hibrido concatenacion,commander,7,7,1
+Hibrido concatenacion,dog,8,8,1
+Hibrido concatenacion,cat,8,8,1
+Hibrido concatenacion,horse,8,8,1
+Hibrido concatenacion,cow,8,8,1
+Hibrido concatenacion,lion,8,37,0
+Hibrido concatenacion,tiger,8,8,1
+Hibrido concatenacion,elephant,8,8,1
+Hibrido concatenacion,pig,8,8,1
+Hibrido concatenacion,bear,8,8,1
+Hibrido concatenacion,mouse,8,15,0
+Hibrido concatenacion,cotton,9,9,1
+Hibrido concatenacion,wool,9,9,1
+Hibrido concatenacion,silk,9,9,1
+Hibrido concatenacion,blue,10,10,1
+Hibrido concatenacion,red,10,10,1
+Hibrido concatenacion,green,10,10,1
+Hibrido concatenacion,yellow,10,10,1
+Hibrido concatenacion,orange,10,16,0
+Hibrido concatenacion,black,10,10,1
+Hibrido concatenacion,purple,10,10,1
+Hibrido concatenacion,white,10,10,1
+Hibrido concatenacion,pink,10,10,1
+Hibrido concatenacion,brown,10,45,0
+Hibrido concatenacion,knife,11,17,0
+Hibrido concatenacion,pan,11,11,1
+Hibrido concatenacion,pot,11,20,0
+Hibrido concatenacion,cup,11,29,0
+Hibrido concatenacion,bowl,11,11,1
+Hibrido concatenacion,church,12,24,0
+Hibrido concatenacion,synagogue,12,12,1
+Hibrido concatenacion,temple,12,12,1
+Hibrido concatenacion,chapel,12,12,1
+Hibrido concatenacion,cathedral,12,12,1
+Hibrido concatenacion,mosque,12,12,1
+Hibrido concatenacion,shrine,12,12,1
+Hibrido concatenacion,monastery,12,12,1
+Hibrido concatenacion,noun,13,13,1
+Hibrido concatenacion,adjective,13,13,1
+Hibrido concatenacion,verb,13,13,1
+Hibrido concatenacion,conjunction,13,13,1
+Hibrido concatenacion,proposition,13,13,1
+Hibrido concatenacion,word,13,13,1
+Hibrido concatenacion,sentence,13,13,1
+Hibrido concatenacion,infinitive,13,13,1
+Hibrido concatenacion,chair,14,18,0
+Hibrido concatenacion,table,14,41,0
+Hibrido concatenacion,bed,14,32,0
+Hibrido concatenacion,desk,14,14,1
+Hibrido concatenacion,lamp,14,32,0
+Hibrido concatenacion,television,14,45,0
+Hibrido concatenacion,legs,15,15,1
+Hibrido concatenacion,arms,15,17,0
+Hibrido concatenacion,head,15,18,0
+Hibrido concatenacion,eye,15,15,1
+Hibrido concatenacion,mouth,15,15,1
+Hibrido concatenacion,nose,15,15,1
+Hibrido concatenacion,finger,15,15,1
+Hibrido concatenacion,ear,15,15,1
+Hibrido concatenacion,hand,15,15,1
+Hibrido concatenacion,apple,16,14,0
+Hibrido concatenacion,orange,16,10,0
+Hibrido concatenacion,gun,17,17,1
+Hibrido concatenacion,rifle,17,17,1
+Hibrido concatenacion,bomb,17,48,0
+Hibrido concatenacion,club,17,29,0
+Hibrido concatenacion,sword,17,15,0
+Hibrido concatenacion,bow,17,15,0
+Hibrido concatenacion,pistol,17,17,1
+Hibrido concatenacion,rope,17,17,1
+Hibrido concatenacion,cannon,17,17,1
+Hibrido concatenacion,president,18,18,1
+Hibrido concatenacion,senator,18,18,1
+Hibrido concatenacion,mayor,18,18,1
+Hibrido concatenacion,secretary,18,18,1
+Hibrido concatenacion,governor,18,18,1
+Hibrido concatenacion,representative,18,18,1
+Hibrido concatenacion,chairman,18,18,1
+Hibrido concatenacion,house,19,32,0
+Hibrido concatenacion,flat,19,41,0
+Hibrido concatenacion,cave,19,28,0
+Hibrido concatenacion,hotel,19,32,0
+Hibrido concatenacion,home,19,50,0
+Hibrido concatenacion,beer,20,38,0
+Hibrido concatenacion,gin,20,38,0
+Hibrido concatenacion,wine,20,38,0
+Hibrido concatenacion,france,21,21,1
+Hibrido concatenacion,america,21,21,1
+Hibrido concatenacion,russia,21,21,1
+Hibrido concatenacion,england,21,21,1
+Hibrido concatenacion,germany,21,21,1
+Hibrido concatenacion,canada,21,21,1
+Hibrido concatenacion,italy,21,21,1
+Hibrido concatenacion,spain,21,21,1
+Hibrido concatenacion,mexico,21,21,1
+Hibrido concatenacion,china,21,21,1
+Hibrido concatenacion,murder,22,22,1
+Hibrido concatenacion,rape,22,22,1
+Hibrido concatenacion,theft,22,22,1
+Hibrido concatenacion,assault,22,22,1
+Hibrido concatenacion,killing,22,22,1
+Hibrido concatenacion,hammer,23,41,0
+Hibrido concatenacion,saw,23,2,0
+Hibrido concatenacion,level,23,41,0
+Hibrido concatenacion,ruler,23,24,0
+Hibrido concatenacion,priest,24,24,1
+Hibrido concatenacion,minister,24,18,0
+Hibrido concatenacion,rabbi,24,27,0
+Hibrido concatenacion,pope,24,24,1
+Hibrido concatenacion,bishop,24,24,1
+Hibrido concatenacion,cardinal,24,24,1
+Hibrido concatenacion,salt,25,38,0
+Hibrido concatenacion,pepper,25,42,0
+Hibrido concatenacion,sugar,25,38,0
+Hibrido concatenacion,oil,26,26,1
+Hibrido concatenacion,gas,26,26,1
+Hibrido concatenacion,coal,26,26,1
+Hibrido concatenacion,wood,26,5,0
+Hibrido concatenacion,diesel,26,39,0
+Hibrido concatenacion,methane,26,33,0
+Hibrido concatenacion,electricity,26,26,1
+Hibrido concatenacion,doctor,27,27,1
+Hibrido concatenacion,lawyer,27,27,1
+Hibrido concatenacion,teacher,27,27,1
+Hibrido concatenacion,engineer,27,27,1
+Hibrido concatenacion,professor,27,27,1
+Hibrido concatenacion,psychologist,27,27,1
+Hibrido concatenacion,mountain,28,28,1
+Hibrido concatenacion,hill,28,19,0
+Hibrido concatenacion,valley,28,28,1
+Hibrido concatenacion,river,28,28,1
+Hibrido concatenacion,plateau,28,28,1
+Hibrido concatenacion,lake,28,28,1
+Hibrido concatenacion,cliff,28,28,1
+Hibrido concatenacion,ocean,28,28,1
+Hibrido concatenacion,volcano,28,28,1
+Hibrido concatenacion,football,29,29,1
+Hibrido concatenacion,baseball,29,29,1
+Hibrido concatenacion,basketball,29,29,1
+Hibrido concatenacion,tennis,29,29,1
+Hibrido concatenacion,swimming,29,41,0
+Hibrido concatenacion,soccer,29,29,1
+Hibrido concatenacion,golf,29,29,1
+Hibrido concatenacion,hockey,29,29,1
+Hibrido concatenacion,bowling,29,29,1
+Hibrido concatenacion,hurricane,30,30,1
+Hibrido concatenacion,rain,30,30,1
+Hibrido concatenacion,snow,30,30,1
+Hibrido concatenacion,storm,30,30,1
+Hibrido concatenacion,wind,30,30,1
+Hibrido concatenacion,clouds,30,33,0
+Hibrido concatenacion,shirt,31,31,1
+Hibrido concatenacion,shoes,31,31,1
+Hibrido concatenacion,coat,31,8,0
+Hibrido concatenacion,dress,31,31,1
+Hibrido concatenacion,hat,31,31,1
+Hibrido concatenacion,window,32,14,0
+Hibrido concatenacion,door,32,32,1
+Hibrido concatenacion,roof,32,32,1
+Hibrido concatenacion,wall,32,32,1
+Hibrido concatenacion,floor,32,32,1
+Hibrido concatenacion,room,32,32,1
+Hibrido concatenacion,brick,32,32,1
+Hibrido concatenacion,hall,32,50,0
+Hibrido concatenacion,oxygen,33,33,1
+Hibrido concatenacion,hydrogen,33,33,1
+Hibrido concatenacion,nitrogen,33,33,1
+Hibrido concatenacion,sodium,33,33,1
+Hibrido concatenacion,helium,33,33,1
+Hibrido concatenacion,chlorine,33,33,1
+Hibrido concatenacion,potassium,33,33,1
+Hibrido concatenacion,carbon,33,33,1
+Hibrido concatenacion,piano,34,34,1
+Hibrido concatenacion,drum,34,34,1
+Hibrido concatenacion,trumpet,34,34,1
+Hibrido concatenacion,violin,34,34,1
+Hibrido concatenacion,clarinet,34,34,1
+Hibrido concatenacion,flute,34,34,1
+Hibrido concatenacion,guitar,34,34,1
+Hibrido concatenacion,dollar,35,35,1
+Hibrido concatenacion,franc,35,35,1
+Hibrido concatenacion,pound,35,35,1
+Hibrido concatenacion,cent,35,35,1
+Hibrido concatenacion,coin,35,35,1
+Hibrido concatenacion,jazz,36,36,1
+Hibrido concatenacion,classical,36,40,0
+Hibrido concatenacion,rock,36,36,1
+Hibrido concatenacion,pop,36,36,1
+Hibrido concatenacion,folk,36,36,1
+Hibrido concatenacion,symphony,36,36,1
+Hibrido concatenacion,opera,36,36,1
+Hibrido concatenacion,blues,36,36,1
+Hibrido concatenacion,concerto,36,34,0
+Hibrido concatenacion,concert,36,36,1
+Hibrido concatenacion,robin,37,45,0
+Hibrido concatenacion,eagle,37,8,0
+Hibrido concatenacion,canary,37,28,0
+Hibrido concatenacion,milk,38,38,1
+Hibrido concatenacion,coke,38,20,0
+Hibrido concatenacion,water,38,26,0
+Hibrido concatenacion,coffee,38,20,0
+Hibrido concatenacion,tea,38,38,1
+Hibrido concatenacion,juice,38,38,1
+Hibrido concatenacion,car,39,39,1
+Hibrido concatenacion,bus,39,39,1
+Hibrido concatenacion,plane,39,39,1
+Hibrido concatenacion,train,39,39,1
+Hibrido concatenacion,truck,39,39,1
+Hibrido concatenacion,bicycle,39,39,1
+Hibrido concatenacion,motorcycle,39,39,1
+Hibrido concatenacion,boat,39,39,1
+Hibrido concatenacion,chemistry,40,40,1
+Hibrido concatenacion,physics,40,40,1
+Hibrido concatenacion,psychology,40,40,1
+Hibrido concatenacion,biology,40,40,1
+Hibrido concatenacion,astronomy,40,40,1
+Hibrido concatenacion,mathematics,40,40,1
+Hibrido concatenacion,geology,40,40,1
+Hibrido concatenacion,ball,41,29,0
+Hibrido concatenacion,game,41,29,0
+Hibrido concatenacion,block,41,32,0
+Hibrido concatenacion,top,41,41,1
+Hibrido concatenacion,bicycle,41,39,0
+Hibrido concatenacion,balloon,41,17,0
+Hibrido concatenacion,corn,42,38,0
+Hibrido concatenacion,bean,42,8,0
+Hibrido concatenacion,potato,42,38,0
+Hibrido concatenacion,fly,43,39,0
+Hibrido concatenacion,ant,43,43,1
+Hibrido concatenacion,bee,43,8,0
+Hibrido concatenacion,spider,43,8,0
+Hibrido concatenacion,mary,44,44,1
+Hibrido concatenacion,sue,44,44,1
+Hibrido concatenacion,anne,44,44,1
+Hibrido concatenacion,jane,44,44,1
+Hibrido concatenacion,carol,44,44,1
+Hibrido concatenacion,barbara,44,44,1
+Hibrido concatenacion,linda,44,44,1
+Hibrido concatenacion,joan,44,44,1
+Hibrido concatenacion,john,45,45,1
+Hibrido concatenacion,bob,45,45,1
+Hibrido concatenacion,bill,45,45,1
+Hibrido concatenacion,jim,45,45,1
+Hibrido concatenacion,tom,45,45,1
+Hibrido concatenacion,joe,45,45,1
+Hibrido concatenacion,dick,45,45,1
+Hibrido concatenacion,mike,45,45,1
+Hibrido concatenacion,george,45,45,1
+Hibrido concatenacion,jack,45,45,1
+Hibrido concatenacion,cancer,46,46,1
+Hibrido concatenacion,tuberculosis,46,46,1
+Hibrido concatenacion,malaria,46,46,1
+Hibrido concatenacion,cold,46,30,0
+Hibrido concatenacion,oak,47,47,1
+Hibrido concatenacion,pine,47,47,1
+Hibrido concatenacion,cruiser,48,48,1
+Hibrido concatenacion,submarine,48,48,1
+Hibrido concatenacion,bass,49,34,0
+Hibrido concatenacion,salmon,49,42,0
+Hibrido concatenacion,philadelphia,50,50,1
+Hibrido concatenacion,chicago,50,50,1
+Hibrido concatenacion,detroit,50,50,1
+Hibrido concatenacion,washington,50,50,1
+Hibrido concatenacion,dallas,50,50,1
+Hibrido concatenacion,baltimore,50,50,1
+Hibrido concatenacion,london,50,50,1
+Hibrido concatenacion,paris,50,21,0
+Hibrido concatenacion,miami,50,50,1
+Hibrido concatenacion,boston,50,50,1
+Hibrido suma ponderada,diamond,1,5,0
+Hibrido suma ponderada,ruby,1,14,0
+Hibrido suma ponderada,pearl,1,28,0
+Hibrido suma ponderada,hour,2,2,1
+Hibrido suma ponderada,minute,2,4,0
+Hibrido suma ponderada,second,2,2,1
+Hibrido suma ponderada,year,2,2,1
+Hibrido suma ponderada,day,2,2,1
+Hibrido suma ponderada,century,2,23,0
+Hibrido suma ponderada,month,2,2,1
+Hibrido suma ponderada,decade,2,2,1
+Hibrido suma ponderada,week,2,2,1
+Hibrido suma ponderada,uncle,3,3,1
+Hibrido suma ponderada,father,3,3,1
+Hibrido suma ponderada,mother,3,3,1
+Hibrido suma ponderada,brother,3,3,1
+Hibrido suma ponderada,sister,3,3,1
+Hibrido suma ponderada,cousin,3,3,1
+Hibrido suma ponderada,grandfather,3,3,1
+Hibrido suma ponderada,grandmother,3,3,1
+Hibrido suma ponderada,nephew,3,3,1
+Hibrido suma ponderada,mile,4,4,1
+Hibrido suma ponderada,foot,4,4,1
+Hibrido suma ponderada,inch,4,17,0
+Hibrido suma ponderada,yard,4,4,1
+Hibrido suma ponderada,metre,4,4,1
+Hibrido suma ponderada,acre,4,4,1
+Hibrido suma ponderada,iron,5,5,1
+Hibrido suma ponderada,copper,5,5,1
+Hibrido suma ponderada,steel,5,5,1
+Hibrido suma ponderada,gold,5,5,1
+Hibrido suma ponderada,aluminium,5,33,0
+Hibrido suma ponderada,silver,5,5,1
+Hibrido suma ponderada,tin,5,5,1
+Hibrido suma ponderada,zinc,5,5,1
+Hibrido suma ponderada,brass,5,34,0
+Hibrido suma ponderada,lead,5,5,1
+Hibrido suma ponderada,magazine,6,6,1
+Hibrido suma ponderada,book,6,6,1
+Hibrido suma ponderada,newspaper,6,50,0
+Hibrido suma ponderada,novel,6,44,0
+Hibrido suma ponderada,textbook,6,40,0
+Hibrido suma ponderada,paper,6,14,0
+Hibrido suma ponderada,article,6,6,1
+Hibrido suma ponderada,letter,6,6,1
+Hibrido suma ponderada,journal,6,6,1
+Hibrido suma ponderada,lieutenant,7,7,1
+Hibrido suma ponderada,general,7,7,1
+Hibrido suma ponderada,private,7,50,0
+Hibrido suma ponderada,captain,7,37,0
+Hibrido suma ponderada,colonel,7,7,1
+Hibrido suma ponderada,major,7,23,0
+Hibrido suma ponderada,admiral,7,7,1
+Hibrido suma ponderada,commander,7,7,1
+Hibrido suma ponderada,dog,8,8,1
+Hibrido suma ponderada,cat,8,8,1
+Hibrido suma ponderada,horse,8,8,1
+Hibrido suma ponderada,cow,8,8,1
+Hibrido suma ponderada,lion,8,37,0
+Hibrido suma ponderada,tiger,8,8,1
+Hibrido suma ponderada,elephant,8,8,1
+Hibrido suma ponderada,pig,8,8,1
+Hibrido suma ponderada,bear,8,8,1
+Hibrido suma ponderada,mouse,8,15,0
+Hibrido suma ponderada,cotton,9,9,1
+Hibrido suma ponderada,wool,9,9,1
+Hibrido suma ponderada,silk,9,9,1
+Hibrido suma ponderada,blue,10,10,1
+Hibrido suma ponderada,red,10,10,1
+Hibrido suma ponderada,green,10,10,1
+Hibrido suma ponderada,yellow,10,10,1
+Hibrido suma ponderada,orange,10,16,0
+Hibrido suma ponderada,black,10,10,1
+Hibrido suma ponderada,purple,10,10,1
+Hibrido suma ponderada,white,10,10,1
+Hibrido suma ponderada,pink,10,10,1
+Hibrido suma ponderada,brown,10,45,0
+Hibrido suma ponderada,knife,11,17,0
+Hibrido suma ponderada,pan,11,37,0
+Hibrido suma ponderada,pot,11,42,0
+Hibrido suma ponderada,cup,11,29,0
+Hibrido suma ponderada,bowl,11,11,1
+Hibrido suma ponderada,church,12,24,0
+Hibrido suma ponderada,synagogue,12,12,1
+Hibrido suma ponderada,temple,12,12,1
+Hibrido suma ponderada,chapel,12,12,1
+Hibrido suma ponderada,cathedral,12,12,1
+Hibrido suma ponderada,mosque,12,12,1
+Hibrido suma ponderada,shrine,12,12,1
+Hibrido suma ponderada,monastery,12,12,1
+Hibrido suma ponderada,noun,13,13,1
+Hibrido suma ponderada,adjective,13,13,1
+Hibrido suma ponderada,verb,13,13,1
+Hibrido suma ponderada,conjunction,13,13,1
+Hibrido suma ponderada,proposition,13,13,1
+Hibrido suma ponderada,word,13,13,1
+Hibrido suma ponderada,sentence,13,13,1
+Hibrido suma ponderada,infinitive,13,13,1
+Hibrido suma ponderada,chair,14,27,0
+Hibrido suma ponderada,table,14,41,0
+Hibrido suma ponderada,bed,14,32,0
+Hibrido suma ponderada,desk,14,14,1
+Hibrido suma ponderada,lamp,14,32,0
+Hibrido suma ponderada,television,14,6,0
+Hibrido suma ponderada,legs,15,15,1
+Hibrido suma ponderada,arms,15,17,0
+Hibrido suma ponderada,head,15,18,0
+Hibrido suma ponderada,eye,15,15,1
+Hibrido suma ponderada,mouth,15,15,1
+Hibrido suma ponderada,nose,15,15,1
+Hibrido suma ponderada,finger,15,15,1
+Hibrido suma ponderada,ear,15,15,1
+Hibrido suma ponderada,hand,15,15,1
+Hibrido suma ponderada,apple,16,14,0
+Hibrido suma ponderada,orange,16,10,0
+Hibrido suma ponderada,gun,17,17,1
+Hibrido suma ponderada,rifle,17,17,1
+Hibrido suma ponderada,bomb,17,17,1
+Hibrido suma ponderada,club,17,29,0
+Hibrido suma ponderada,sword,17,15,0
+Hibrido suma ponderada,bow,17,17,1
+Hibrido suma ponderada,pistol,17,17,1
+Hibrido suma ponderada,rope,17,17,1
+Hibrido suma ponderada,cannon,17,17,1
+Hibrido suma ponderada,president,18,18,1
+Hibrido suma ponderada,senator,18,18,1
+Hibrido suma ponderada,mayor,18,18,1
+Hibrido suma ponderada,secretary,18,18,1
+Hibrido suma ponderada,governor,18,18,1
+Hibrido suma ponderada,representative,18,18,1
+Hibrido suma ponderada,chairman,18,18,1
+Hibrido suma ponderada,house,19,50,0
+Hibrido suma ponderada,flat,19,5,0
+Hibrido suma ponderada,cave,19,28,0
+Hibrido suma ponderada,hotel,19,50,0
+Hibrido suma ponderada,home,19,50,0
+Hibrido suma ponderada,beer,20,38,0
+Hibrido suma ponderada,gin,20,11,0
+Hibrido suma ponderada,wine,20,38,0
+Hibrido suma ponderada,france,21,21,1
+Hibrido suma ponderada,america,21,21,1
+Hibrido suma ponderada,russia,21,21,1
+Hibrido suma ponderada,england,21,21,1
+Hibrido suma ponderada,germany,21,21,1
+Hibrido suma ponderada,canada,21,21,1
+Hibrido suma ponderada,italy,21,21,1
+Hibrido suma ponderada,spain,21,21,1
+Hibrido suma ponderada,mexico,21,21,1
+Hibrido suma ponderada,china,21,21,1
+Hibrido suma ponderada,murder,22,22,1
+Hibrido suma ponderada,rape,22,22,1
+Hibrido suma ponderada,theft,22,22,1
+Hibrido suma ponderada,assault,22,22,1
+Hibrido suma ponderada,killing,22,22,1
+Hibrido suma ponderada,hammer,23,15,0
+Hibrido suma ponderada,saw,23,7,0
+Hibrido suma ponderada,level,23,41,0
+Hibrido suma ponderada,ruler,23,24,0
+Hibrido suma ponderada,priest,24,24,1
+Hibrido suma ponderada,minister,24,18,0
+Hibrido suma ponderada,rabbi,24,27,0
+Hibrido suma ponderada,pope,24,24,1
+Hibrido suma ponderada,bishop,24,24,1
+Hibrido suma ponderada,cardinal,24,24,1
+Hibrido suma ponderada,salt,25,5,0
+Hibrido suma ponderada,pepper,25,42,0
+Hibrido suma ponderada,sugar,25,38,0
+Hibrido suma ponderada,oil,26,26,1
+Hibrido suma ponderada,gas,26,26,1
+Hibrido suma ponderada,coal,26,26,1
+Hibrido suma ponderada,wood,26,9,0
+Hibrido suma ponderada,diesel,26,39,0
+Hibrido suma ponderada,methane,26,33,0
+Hibrido suma ponderada,electricity,26,26,1
+Hibrido suma ponderada,doctor,27,27,1
+Hibrido suma ponderada,lawyer,27,27,1
+Hibrido suma ponderada,teacher,27,27,1
+Hibrido suma ponderada,engineer,27,27,1
+Hibrido suma ponderada,professor,27,27,1
+Hibrido suma ponderada,psychologist,27,27,1
+Hibrido suma ponderada,mountain,28,28,1
+Hibrido suma ponderada,hill,28,19,0
+Hibrido suma ponderada,valley,28,28,1
+Hibrido suma ponderada,river,28,28,1
+Hibrido suma ponderada,plateau,28,28,1
+Hibrido suma ponderada,lake,28,28,1
+Hibrido suma ponderada,cliff,28,49,0
+Hibrido suma ponderada,ocean,28,28,1
+Hibrido suma ponderada,volcano,28,28,1
+Hibrido suma ponderada,football,29,29,1
+Hibrido suma ponderada,baseball,29,29,1
+Hibrido suma ponderada,basketball,29,29,1
+Hibrido suma ponderada,tennis,29,29,1
+Hibrido suma ponderada,swimming,29,41,0
+Hibrido suma ponderada,soccer,29,29,1
+Hibrido suma ponderada,golf,29,29,1
+Hibrido suma ponderada,hockey,29,29,1
+Hibrido suma ponderada,bowling,29,17,0
+Hibrido suma ponderada,hurricane,30,30,1
+Hibrido suma ponderada,rain,30,30,1
+Hibrido suma ponderada,snow,30,30,1
+Hibrido suma ponderada,storm,30,30,1
+Hibrido suma ponderada,wind,30,30,1
+Hibrido suma ponderada,clouds,30,33,0
+Hibrido suma ponderada,shirt,31,31,1
+Hibrido suma ponderada,shoes,31,31,1
+Hibrido suma ponderada,coat,31,8,0
+Hibrido suma ponderada,dress,31,31,1
+Hibrido suma ponderada,hat,31,31,1
+Hibrido suma ponderada,window,32,14,0
+Hibrido suma ponderada,door,32,32,1
+Hibrido suma ponderada,roof,32,32,1
+Hibrido suma ponderada,wall,32,32,1
+Hibrido suma ponderada,floor,32,32,1
+Hibrido suma ponderada,room,32,14,0
+Hibrido suma ponderada,brick,32,32,1
+Hibrido suma ponderada,hall,32,45,0
+Hibrido suma ponderada,oxygen,33,33,1
+Hibrido suma ponderada,hydrogen,33,33,1
+Hibrido suma ponderada,nitrogen,33,33,1
+Hibrido suma ponderada,sodium,33,33,1
+Hibrido suma ponderada,helium,33,33,1
+Hibrido suma ponderada,chlorine,33,33,1
+Hibrido suma ponderada,potassium,33,33,1
+Hibrido suma ponderada,carbon,33,33,1
+Hibrido suma ponderada,piano,34,34,1
+Hibrido suma ponderada,drum,34,34,1
+Hibrido suma ponderada,trumpet,34,34,1
+Hibrido suma ponderada,violin,34,34,1
+Hibrido suma ponderada,clarinet,34,34,1
+Hibrido suma ponderada,flute,34,34,1
+Hibrido suma ponderada,guitar,34,34,1
+Hibrido suma ponderada,dollar,35,35,1
+Hibrido suma ponderada,franc,35,35,1
+Hibrido suma ponderada,pound,35,35,1
+Hibrido suma ponderada,cent,35,35,1
+Hibrido suma ponderada,coin,35,35,1
+Hibrido suma ponderada,jazz,36,36,1
+Hibrido suma ponderada,classical,36,40,0
+Hibrido suma ponderada,rock,36,36,1
+Hibrido suma ponderada,pop,36,36,1
+Hibrido suma ponderada,folk,36,36,1
+Hibrido suma ponderada,symphony,36,36,1
+Hibrido suma ponderada,opera,36,36,1
+Hibrido suma ponderada,blues,36,36,1
+Hibrido suma ponderada,concerto,36,34,0
+Hibrido suma ponderada,concert,36,36,1
+Hibrido suma ponderada,robin,37,45,0
+Hibrido suma ponderada,eagle,37,8,0
+Hibrido suma ponderada,canary,37,28,0
+Hibrido suma ponderada,milk,38,38,1
+Hibrido suma ponderada,coke,38,20,0
+Hibrido suma ponderada,water,38,26,0
+Hibrido suma ponderada,coffee,38,20,0
+Hibrido suma ponderada,tea,38,38,1
+Hibrido suma ponderada,juice,38,38,1
+Hibrido suma ponderada,car,39,39,1
+Hibrido suma ponderada,bus,39,39,1
+Hibrido suma ponderada,plane,39,41,0
+Hibrido suma ponderada,train,39,39,1
+Hibrido suma ponderada,truck,39,39,1
+Hibrido suma ponderada,bicycle,39,39,1
+Hibrido suma ponderada,motorcycle,39,39,1
+Hibrido suma ponderada,boat,39,39,1
+Hibrido suma ponderada,chemistry,40,40,1
+Hibrido suma ponderada,physics,40,40,1
+Hibrido suma ponderada,psychology,40,40,1
+Hibrido suma ponderada,biology,40,40,1
+Hibrido suma ponderada,astronomy,40,40,1
+Hibrido suma ponderada,mathematics,40,40,1
+Hibrido suma ponderada,geology,40,40,1
+Hibrido suma ponderada,ball,41,29,0
+Hibrido suma ponderada,game,41,29,0
+Hibrido suma ponderada,block,41,32,0
+Hibrido suma ponderada,top,41,41,1
+Hibrido suma ponderada,bicycle,41,39,0
+Hibrido suma ponderada,balloon,41,17,0
+Hibrido suma ponderada,corn,42,38,0
+Hibrido suma ponderada,bean,42,8,0
+Hibrido suma ponderada,potato,42,38,0
+Hibrido suma ponderada,fly,43,41,0
+Hibrido suma ponderada,ant,43,43,1
+Hibrido suma ponderada,bee,43,8,0
+Hibrido suma ponderada,spider,43,8,0
+Hibrido suma ponderada,mary,44,44,1
+Hibrido suma ponderada,sue,44,44,1
+Hibrido suma ponderada,anne,44,44,1
+Hibrido suma ponderada,jane,44,44,1
+Hibrido suma ponderada,carol,44,44,1
+Hibrido suma ponderada,barbara,44,44,1
+Hibrido suma ponderada,linda,44,44,1
+Hibrido suma ponderada,joan,44,44,1
+Hibrido suma ponderada,john,45,45,1
+Hibrido suma ponderada,bob,45,45,1
+Hibrido suma ponderada,bill,45,45,1
+Hibrido suma ponderada,jim,45,45,1
+Hibrido suma ponderada,tom,45,45,1
+Hibrido suma ponderada,joe,45,45,1
+Hibrido suma ponderada,dick,45,45,1
+Hibrido suma ponderada,mike,45,45,1
+Hibrido suma ponderada,george,45,45,1
+Hibrido suma ponderada,jack,45,45,1
+Hibrido suma ponderada,cancer,46,46,1
+Hibrido suma ponderada,tuberculosis,46,46,1
+Hibrido suma ponderada,malaria,46,46,1
+Hibrido suma ponderada,cold,46,30,0
+Hibrido suma ponderada,oak,47,47,1
+Hibrido suma ponderada,pine,47,47,1
+Hibrido suma ponderada,cruiser,48,48,1
+Hibrido suma ponderada,submarine,48,48,1
+Hibrido suma ponderada,bass,49,34,0
+Hibrido suma ponderada,salmon,49,25,0
+Hibrido suma ponderada,philadelphia,50,50,1
+Hibrido suma ponderada,chicago,50,50,1
+Hibrido suma ponderada,detroit,50,50,1
+Hibrido suma ponderada,washington,50,50,1
+Hibrido suma ponderada,dallas,50,50,1
+Hibrido suma ponderada,baltimore,50,50,1
+Hibrido suma ponderada,london,50,50,1
+Hibrido suma ponderada,paris,50,21,0
+Hibrido suma ponderada,miami,50,50,1
+Hibrido suma ponderada,boston,50,50,1
+Hibrido PCA,diamond,1,5,0
+Hibrido PCA,ruby,1,16,0
+Hibrido PCA,pearl,1,47,0
+Hibrido PCA,hour,2,2,1
+Hibrido PCA,minute,2,4,0
+Hibrido PCA,second,2,2,1
+Hibrido PCA,year,2,2,1
+Hibrido PCA,day,2,2,1
+Hibrido PCA,century,2,23,0
+Hibrido PCA,month,2,2,1
+Hibrido PCA,decade,2,2,1
+Hibrido PCA,week,2,2,1
+Hibrido PCA,uncle,3,3,1
+Hibrido PCA,father,3,3,1
+Hibrido PCA,mother,3,3,1
+Hibrido PCA,brother,3,3,1
+Hibrido PCA,sister,3,3,1
+Hibrido PCA,cousin,3,3,1
+Hibrido PCA,grandfather,3,3,1
+Hibrido PCA,grandmother,3,3,1
+Hibrido PCA,nephew,3,3,1
+Hibrido PCA,mile,4,4,1
+Hibrido PCA,foot,4,15,0
+Hibrido PCA,inch,4,4,1
+Hibrido PCA,yard,4,4,1
+Hibrido PCA,metre,4,4,1
+Hibrido PCA,acre,4,4,1
+Hibrido PCA,iron,5,5,1
+Hibrido PCA,copper,5,5,1
+Hibrido PCA,steel,5,5,1
+Hibrido PCA,gold,5,5,1
+Hibrido PCA,aluminium,5,33,0
+Hibrido PCA,silver,5,5,1
+Hibrido PCA,tin,5,5,1
+Hibrido PCA,zinc,5,5,1
+Hibrido PCA,brass,5,34,0
+Hibrido PCA,lead,5,5,1
+Hibrido PCA,magazine,6,6,1
+Hibrido PCA,book,6,6,1
+Hibrido PCA,newspaper,6,6,1
+Hibrido PCA,novel,6,44,0
+Hibrido PCA,textbook,6,40,0
+Hibrido PCA,paper,6,6,1
+Hibrido PCA,article,6,6,1
+Hibrido PCA,letter,6,6,1
+Hibrido PCA,journal,6,6,1
+Hibrido PCA,lieutenant,7,7,1
+Hibrido PCA,general,7,7,1
+Hibrido PCA,private,7,50,0
+Hibrido PCA,captain,7,37,0
+Hibrido PCA,colonel,7,7,1
+Hibrido PCA,major,7,2,0
+Hibrido PCA,admiral,7,7,1
+Hibrido PCA,commander,7,7,1
+Hibrido PCA,dog,8,8,1
+Hibrido PCA,cat,8,8,1
+Hibrido PCA,horse,8,8,1
+Hibrido PCA,cow,8,8,1
+Hibrido PCA,lion,8,37,0
+Hibrido PCA,tiger,8,8,1
+Hibrido PCA,elephant,8,8,1
+Hibrido PCA,pig,8,8,1
+Hibrido PCA,bear,8,8,1
+Hibrido PCA,mouse,8,15,0
+Hibrido PCA,cotton,9,9,1
+Hibrido PCA,wool,9,9,1
+Hibrido PCA,silk,9,9,1
+Hibrido PCA,blue,10,10,1
+Hibrido PCA,red,10,10,1
+Hibrido PCA,green,10,10,1
+Hibrido PCA,yellow,10,10,1
+Hibrido PCA,orange,10,16,0
+Hibrido PCA,black,10,10,1
+Hibrido PCA,purple,10,10,1
+Hibrido PCA,white,10,10,1
+Hibrido PCA,pink,10,10,1
+Hibrido PCA,brown,10,45,0
+Hibrido PCA,knife,11,17,0
+Hibrido PCA,pan,11,10,0
+Hibrido PCA,pot,11,20,0
+Hibrido PCA,cup,11,29,0
+Hibrido PCA,bowl,11,11,1
+Hibrido PCA,church,12,24,0
+Hibrido PCA,synagogue,12,12,1
+Hibrido PCA,temple,12,12,1
+Hibrido PCA,chapel,12,12,1
+Hibrido PCA,cathedral,12,12,1
+Hibrido PCA,mosque,12,12,1
+Hibrido PCA,shrine,12,12,1
+Hibrido PCA,monastery,12,12,1
+Hibrido PCA,noun,13,13,1
+Hibrido PCA,adjective,13,13,1
+Hibrido PCA,verb,13,13,1
+Hibrido PCA,conjunction,13,13,1
+Hibrido PCA,proposition,13,13,1
+Hibrido PCA,word,13,13,1
+Hibrido PCA,sentence,13,13,1
+Hibrido PCA,infinitive,13,13,1
+Hibrido PCA,chair,14,18,0
+Hibrido PCA,table,14,41,0
+Hibrido PCA,bed,14,32,0
+Hibrido PCA,desk,14,32,0
+Hibrido PCA,lamp,14,32,0
+Hibrido PCA,television,14,45,0
+Hibrido PCA,legs,15,15,1
+Hibrido PCA,arms,15,31,0
+Hibrido PCA,head,15,18,0
+Hibrido PCA,eye,15,15,1
+Hibrido PCA,mouth,15,15,1
+Hibrido PCA,nose,15,15,1
+Hibrido PCA,finger,15,15,1
+Hibrido PCA,ear,15,15,1
+Hibrido PCA,hand,15,15,1
+Hibrido PCA,apple,16,8,0
+Hibrido PCA,orange,16,10,0
+Hibrido PCA,gun,17,17,1
+Hibrido PCA,rifle,17,17,1
+Hibrido PCA,bomb,17,48,0
+Hibrido PCA,club,17,29,0
+Hibrido PCA,sword,17,15,0
+Hibrido PCA,bow,17,15,0
+Hibrido PCA,pistol,17,17,1
+Hibrido PCA,rope,17,17,1
+Hibrido PCA,cannon,17,17,1
+Hibrido PCA,president,18,18,1
+Hibrido PCA,senator,18,18,1
+Hibrido PCA,mayor,18,18,1
+Hibrido PCA,secretary,18,18,1
+Hibrido PCA,governor,18,18,1
+Hibrido PCA,representative,18,18,1
+Hibrido PCA,chairman,18,18,1
+Hibrido PCA,house,19,18,0
+Hibrido PCA,flat,19,5,0
+Hibrido PCA,cave,19,28,0
+Hibrido PCA,hotel,19,50,0
+Hibrido PCA,home,19,50,0
+Hibrido PCA,beer,20,38,0
+Hibrido PCA,gin,20,38,0
+Hibrido PCA,wine,20,38,0
+Hibrido PCA,france,21,21,1
+Hibrido PCA,america,21,21,1
+Hibrido PCA,russia,21,21,1
+Hibrido PCA,england,21,21,1
+Hibrido PCA,germany,21,21,1
+Hibrido PCA,canada,21,21,1
+Hibrido PCA,italy,21,21,1
+Hibrido PCA,spain,21,21,1
+Hibrido PCA,mexico,21,21,1
+Hibrido PCA,china,21,21,1
+Hibrido PCA,murder,22,22,1
+Hibrido PCA,rape,22,22,1
+Hibrido PCA,theft,22,22,1
+Hibrido PCA,assault,22,48,0
+Hibrido PCA,killing,22,22,1
+Hibrido PCA,hammer,23,41,0
+Hibrido PCA,saw,23,2,0
+Hibrido PCA,level,23,41,0
+Hibrido PCA,ruler,23,24,0
+Hibrido PCA,priest,24,24,1
+Hibrido PCA,minister,24,18,0
+Hibrido PCA,rabbi,24,27,0
+Hibrido PCA,pope,24,24,1
+Hibrido PCA,bishop,24,24,1
+Hibrido PCA,cardinal,24,24,1
+Hibrido PCA,salt,25,38,0
+Hibrido PCA,pepper,25,42,0
+Hibrido PCA,sugar,25,38,0
+Hibrido PCA,oil,26,26,1
+Hibrido PCA,gas,26,26,1
+Hibrido PCA,coal,26,26,1
+Hibrido PCA,wood,26,5,0
+Hibrido PCA,diesel,26,39,0
+Hibrido PCA,methane,26,33,0
+Hibrido PCA,electricity,26,26,1
+Hibrido PCA,doctor,27,27,1
+Hibrido PCA,lawyer,27,27,1
+Hibrido PCA,teacher,27,27,1
+Hibrido PCA,engineer,27,27,1
+Hibrido PCA,professor,27,27,1
+Hibrido PCA,psychologist,27,27,1
+Hibrido PCA,mountain,28,28,1
+Hibrido PCA,hill,28,19,0
+Hibrido PCA,valley,28,28,1
+Hibrido PCA,river,28,28,1
+Hibrido PCA,plateau,28,28,1
+Hibrido PCA,lake,28,28,1
+Hibrido PCA,cliff,28,28,1
+Hibrido PCA,ocean,28,28,1
+Hibrido PCA,volcano,28,28,1
+Hibrido PCA,football,29,29,1
+Hibrido PCA,baseball,29,29,1
+Hibrido PCA,basketball,29,29,1
+Hibrido PCA,tennis,29,29,1
+Hibrido PCA,swimming,29,29,1
+Hibrido PCA,soccer,29,29,1
+Hibrido PCA,golf,29,29,1
+Hibrido PCA,hockey,29,29,1
+Hibrido PCA,bowling,29,29,1
+Hibrido PCA,hurricane,30,30,1
+Hibrido PCA,rain,30,30,1
+Hibrido PCA,snow,30,30,1
+Hibrido PCA,storm,30,30,1
+Hibrido PCA,wind,30,30,1
+Hibrido PCA,clouds,30,33,0
+Hibrido PCA,shirt,31,31,1
+Hibrido PCA,shoes,31,31,1
+Hibrido PCA,coat,31,8,0
+Hibrido PCA,dress,31,31,1
+Hibrido PCA,hat,31,31,1
+Hibrido PCA,window,32,14,0
+Hibrido PCA,door,32,32,1
+Hibrido PCA,roof,32,32,1
+Hibrido PCA,wall,32,32,1
+Hibrido PCA,floor,32,32,1
+Hibrido PCA,room,32,19,0
+Hibrido PCA,brick,32,32,1
+Hibrido PCA,hall,32,45,0
+Hibrido PCA,oxygen,33,33,1
+Hibrido PCA,hydrogen,33,33,1
+Hibrido PCA,nitrogen,33,33,1
+Hibrido PCA,sodium,33,33,1
+Hibrido PCA,helium,33,33,1
+Hibrido PCA,chlorine,33,33,1
+Hibrido PCA,potassium,33,33,1
+Hibrido PCA,carbon,33,33,1
+Hibrido PCA,piano,34,34,1
+Hibrido PCA,drum,34,34,1
+Hibrido PCA,trumpet,34,34,1
+Hibrido PCA,violin,34,34,1
+Hibrido PCA,clarinet,34,34,1
+Hibrido PCA,flute,34,34,1
+Hibrido PCA,guitar,34,34,1
+Hibrido PCA,dollar,35,35,1
+Hibrido PCA,franc,35,35,1
+Hibrido PCA,pound,35,35,1
+Hibrido PCA,cent,35,35,1
+Hibrido PCA,coin,35,35,1
+Hibrido PCA,jazz,36,36,1
+Hibrido PCA,classical,36,40,0
+Hibrido PCA,rock,36,36,1
+Hibrido PCA,pop,36,36,1
+Hibrido PCA,folk,36,36,1
+Hibrido PCA,symphony,36,36,1
+Hibrido PCA,opera,36,36,1
+Hibrido PCA,blues,36,36,1
+Hibrido PCA,concerto,36,34,0
+Hibrido PCA,concert,36,36,1
+Hibrido PCA,robin,37,45,0
+Hibrido PCA,eagle,37,8,0
+Hibrido PCA,canary,37,28,0
+Hibrido PCA,milk,38,38,1
+Hibrido PCA,coke,38,20,0
+Hibrido PCA,water,38,26,0
+Hibrido PCA,coffee,38,20,0
+Hibrido PCA,tea,38,38,1
+Hibrido PCA,juice,38,38,1
+Hibrido PCA,car,39,39,1
+Hibrido PCA,bus,39,39,1
+Hibrido PCA,plane,39,39,1
+Hibrido PCA,train,39,39,1
+Hibrido PCA,truck,39,39,1
+Hibrido PCA,bicycle,39,39,1
+Hibrido PCA,motorcycle,39,39,1
+Hibrido PCA,boat,39,39,1
+Hibrido PCA,chemistry,40,40,1
+Hibrido PCA,physics,40,40,1
+Hibrido PCA,psychology,40,40,1
+Hibrido PCA,biology,40,40,1
+Hibrido PCA,astronomy,40,40,1
+Hibrido PCA,mathematics,40,40,1
+Hibrido PCA,geology,40,40,1
+Hibrido PCA,ball,41,29,0
+Hibrido PCA,game,41,29,0
+Hibrido PCA,block,41,32,0
+Hibrido PCA,top,41,41,1
+Hibrido PCA,bicycle,41,39,0
+Hibrido PCA,balloon,41,17,0
+Hibrido PCA,corn,42,38,0
+Hibrido PCA,bean,42,42,1
+Hibrido PCA,potato,42,38,0
+Hibrido PCA,fly,43,39,0
+Hibrido PCA,ant,43,43,1
+Hibrido PCA,bee,43,8,0
+Hibrido PCA,spider,43,8,0
+Hibrido PCA,mary,44,44,1
+Hibrido PCA,sue,44,44,1
+Hibrido PCA,anne,44,44,1
+Hibrido PCA,jane,44,44,1
+Hibrido PCA,carol,44,44,1
+Hibrido PCA,barbara,44,44,1
+Hibrido PCA,linda,44,44,1
+Hibrido PCA,joan,44,44,1
+Hibrido PCA,john,45,45,1
+Hibrido PCA,bob,45,45,1
+Hibrido PCA,bill,45,45,1
+Hibrido PCA,jim,45,45,1
+Hibrido PCA,tom,45,45,1
+Hibrido PCA,joe,45,45,1
+Hibrido PCA,dick,45,45,1
+Hibrido PCA,mike,45,45,1
+Hibrido PCA,george,45,45,1
+Hibrido PCA,jack,45,45,1
+Hibrido PCA,cancer,46,46,1
+Hibrido PCA,tuberculosis,46,46,1
+Hibrido PCA,malaria,46,46,1
+Hibrido PCA,cold,46,30,0
+Hibrido PCA,oak,47,47,1
+Hibrido PCA,pine,47,47,1
+Hibrido PCA,cruiser,48,48,1
+Hibrido PCA,submarine,48,48,1
+Hibrido PCA,bass,49,34,0
+Hibrido PCA,salmon,49,25,0
+Hibrido PCA,philadelphia,50,50,1
+Hibrido PCA,chicago,50,50,1
+Hibrido PCA,detroit,50,50,1
+Hibrido PCA,washington,50,50,1
+Hibrido PCA,dallas,50,50,1
+Hibrido PCA,baltimore,50,50,1
+Hibrido PCA,london,50,50,1
+Hibrido PCA,paris,50,21,0
+Hibrido PCA,miami,50,50,1
+Hibrido PCA,boston,50,50,1

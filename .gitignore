@@ -1,0 +1,22 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Grafo de co-ocurrencia y recorridos (regenerables, superan 100 MB)
+graph/*.csv
+graph/*.graphml
+graph/*.pkl
+graph/*.txt
+
+# Modelos y vectores entrenados (regenerables)
+results/*.model
+results/*.npy
+results/*_vectors.txt
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/
